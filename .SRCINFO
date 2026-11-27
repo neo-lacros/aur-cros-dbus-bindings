@@ -1,0 +1,16 @@
+pkgbase = cros-dbus-bindings
+	pkgdesc = ChromiumOS D-Bus C++ bindings generator from XML introspection specifications
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/chromeos-dbus-bindings
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = go
+	makedepends = git
+	options = !lto
+	source = platform2::git+https://chromium.googlesource.com/chromiumos/platform2#branch=main
+	source = go-cmp-0.5.6.tar.gz::https://github.com/google/go-cmp/archive/refs/tags/v0.5.6.tar.gz
+	sha256sums = SKIP
+	sha256sums = cba2118596f694c135b3f3d6fe49b73ca2a7882aa4d7f346e341cb106afce5f1
+
+pkgname = cros-dbus-bindings
